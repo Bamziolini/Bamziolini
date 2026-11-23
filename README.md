@@ -2,4 +2,4 @@ Came to report a bug in Godot,
 
 stayed for absolutely no reason at all.
 
-...I think.
+Well, at least that's what I think.
